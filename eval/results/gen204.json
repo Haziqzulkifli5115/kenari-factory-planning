@@ -1,0 +1,297 @@
+{
+ "report": {
+  "cost": {
+   "expedite": 10875.0,
+   "holding": 2556.31,
+   "late_penalty": 27350.0,
+   "obsolete": 0.0,
+   "overtime": 0.0,
+   "waste": 3684.4
+  },
+  "day": 26,
+  "kpi": {
+   "idle_minutes_lost": 0,
+   "late_days": 10,
+   "on_time": 51,
+   "on_time_pct": 75.0,
+   "open_orders": 14,
+   "orders_done": 54,
+   "orders_total": 69,
+   "shortage_events": 226,
+   "shortage_units": 58060
+  },
+  "scenario": "gen204",
+  "total_cost": 44465.71
+ },
+ "replan_ms": {
+  "avg": 212,
+  "max": 394
+ },
+ "days": [
+  {
+   "day": 1,
+   "ms": 394,
+   "projected": 10628.04,
+   "cost": 50.04,
+   "approvals": 3,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 2,
+   "ms": 299,
+   "projected": 12166.81,
+   "cost": 3714.04,
+   "approvals": 8,
+   "ot": {},
+   "expedites": [
+    [
+     "IC-WIFI",
+     500
+    ]
+   ]
+  },
+  {
+   "day": 3,
+   "ms": 249,
+   "projected": 10128.94,
+   "cost": 3757.31,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 4,
+   "ms": 259,
+   "projected": 12478.6,
+   "cost": 3883.93,
+   "approvals": 0,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 5,
+   "ms": 274,
+   "projected": 12447.45,
+   "cost": 7681.47,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 6,
+   "ms": 327,
+   "projected": 15192.94,
+   "cost": 7786.74,
+   "approvals": 4,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 7,
+   "ms": 300,
+   "projected": 16120.33,
+   "cost": 7890.95,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 8,
+   "ms": 247,
+   "projected": 16020.29,
+   "cost": 8001.13,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 9,
+   "ms": 257,
+   "projected": 15870.35,
+   "cost": 8315.02,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 10,
+   "ms": 327,
+   "projected": 25383.94,
+   "cost": 8834.95,
+   "approvals": 2,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 11,
+   "ms": 290,
+   "projected": 24249.28,
+   "cost": 17410.37,
+   "approvals": 4,
+   "ot": {},
+   "expedites": [
+    [
+     "IC-WIFI",
+     1000
+    ]
+   ]
+  },
+  {
+   "day": 12,
+   "ms": 276,
+   "projected": 20039.35,
+   "cost": 19726.46,
+   "approvals": 2,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 13,
+   "ms": 266,
+   "projected": 18234.51,
+   "cost": 22056.43,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 14,
+   "ms": 233,
+   "projected": 20554.0,
+   "cost": 23373.52,
+   "approvals": 2,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 15,
+   "ms": 241,
+   "projected": 20086.04,
+   "cost": 24134.46,
+   "approvals": 2,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 16,
+   "ms": 219,
+   "projected": 20551.93,
+   "cost": 25193.06,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 17,
+   "ms": 179,
+   "projected": 19428.98,
+   "cost": 26649.99,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 18,
+   "ms": 149,
+   "projected": 17930.89,
+   "cost": 28360.6,
+   "approvals": 2,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 19,
+   "ms": 111,
+   "projected": 16209.03,
+   "cost": 30220.7,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 20,
+   "ms": 108,
+   "projected": 14313.84,
+   "cost": 32079.95,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 21,
+   "ms": 102,
+   "projected": 12384.92,
+   "cost": 34176.53,
+   "approvals": 3,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 22,
+   "ms": 87,
+   "projected": 10289.18,
+   "cost": 36522.59,
+   "approvals": 4,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 23,
+   "ms": 61,
+   "projected": 7943.12,
+   "cost": 39170.3,
+   "approvals": 3,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 24,
+   "ms": 35,
+   "projected": 5295.41,
+   "cost": 41818.01,
+   "approvals": 3,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 25,
+   "ms": 16,
+   "projected": 2647.71,
+   "cost": 44465.71,
+   "approvals": 0,
+   "ot": {},
+   "expedites": []
+  }
+ ],
+ "parsing": {
+  "n": 17,
+  "correct": 17,
+  "hallucinated": 0,
+  "wrong": []
+ },
+ "baseline": {
+  "cost": {
+   "expedite": 0.0,
+   "holding": 1656.36,
+   "late_penalty": 57200.0,
+   "obsolete": 0.0,
+   "overtime": 0.0,
+   "waste": 513.0
+  },
+  "day": 26,
+  "kpi": {
+   "idle_minutes_lost": 0,
+   "late_days": 8,
+   "on_time": 42,
+   "on_time_pct": 61.8,
+   "open_orders": 20,
+   "orders_done": 48,
+   "orders_total": 69,
+   "shortage_events": 0,
+   "shortage_units": 0
+  },
+  "scenario": "gen204",
+  "total_cost": 59369.36
+ }
+}

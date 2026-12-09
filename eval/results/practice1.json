@@ -1,0 +1,291 @@
+{
+ "report": {
+  "cost": {
+   "expedite": 15932.0,
+   "holding": 2831.29,
+   "late_penalty": 20550.0,
+   "obsolete": 0,
+   "overtime": 180.0,
+   "waste": 0.0
+  },
+  "day": 26,
+  "kpi": {
+   "idle_minutes_lost": 0,
+   "late_days": 83,
+   "on_time": 39,
+   "on_time_pct": 60.9,
+   "open_orders": 4,
+   "orders_done": 60,
+   "orders_total": 64,
+   "shortage_events": 176,
+   "shortage_units": 55586
+  },
+  "scenario": "practice1",
+  "total_cost": 39493.29
+ },
+ "replan_ms": {
+  "avg": 1996,
+  "max": 9369
+ },
+ "days": [
+  {
+   "day": 1,
+   "ms": 1116,
+   "projected": 9198.04,
+   "cost": 19.39,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 2,
+   "ms": 965,
+   "projected": 16639.11,
+   "cost": 38.71,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 3,
+   "ms": 929,
+   "projected": 16601.43,
+   "cost": 512.52,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 4,
+   "ms": 780,
+   "projected": 16191.76,
+   "cost": 674.2,
+   "approvals": 0,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 5,
+   "ms": 3935,
+   "projected": 17610.73,
+   "cost": 823.89,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 6,
+   "ms": 9369,
+   "projected": 20519.55,
+   "cost": 1989.02,
+   "approvals": 1,
+   "ot": {},
+   "expedites": [
+    [
+     "PCB-H",
+     100
+    ]
+   ]
+  },
+  {
+   "day": 7,
+   "ms": 2919,
+   "projected": 19293.83,
+   "cost": 3014.85,
+   "approvals": 0,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 8,
+   "ms": 5617,
+   "projected": 26371.2,
+   "cost": 3894.73,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 9,
+   "ms": 3317,
+   "projected": 28734.82,
+   "cost": 5111.72,
+   "approvals": 3,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 10,
+   "ms": 4852,
+   "projected": 29451.51,
+   "cost": 6064.03,
+   "approvals": 2,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 11,
+   "ms": 606,
+   "projected": 25058.46,
+   "cost": 15322.56,
+   "approvals": 3,
+   "ot": {},
+   "expedites": [
+    [
+     "IC-WIFI2",
+     1000
+    ]
+   ]
+  },
+  {
+   "day": 12,
+   "ms": 3027,
+   "projected": 17252.53,
+   "cost": 24512.29,
+   "approvals": 3,
+   "ot": {},
+   "expedites": [
+    [
+     "IC-WIFI2",
+     1000
+    ]
+   ]
+  },
+  {
+   "day": 13,
+   "ms": 2450,
+   "projected": 18909.52,
+   "cost": 26165.84,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 14,
+   "ms": 602,
+   "projected": 15823.61,
+   "cost": 27503.02,
+   "approvals": 2,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 15,
+   "ms": 4254,
+   "projected": 15446.45,
+   "cost": 28375.6,
+   "approvals": 2,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 16,
+   "ms": 462,
+   "projected": 15139.88,
+   "cost": 29248.95,
+   "approvals": 2,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 17,
+   "ms": 2865,
+   "projected": 14831.16,
+   "cost": 30516.07,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 18,
+   "ms": 426,
+   "projected": 13565.19,
+   "cost": 32034.8,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 19,
+   "ms": 378,
+   "projected": 12025.79,
+   "cost": 33846.17,
+   "approvals": 0,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 20,
+   "ms": 379,
+   "projected": 8675.74,
+   "cost": 35342.86,
+   "approvals": 1,
+   "ot": {
+    "S2": 60
+   },
+   "expedites": []
+  },
+  {
+   "day": 21,
+   "ms": 272,
+   "projected": 7196.65,
+   "cost": 36486.58,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 22,
+   "ms": 171,
+   "projected": 3006.7,
+   "cost": 37712.52,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 23,
+   "ms": 122,
+   "projected": 1780.76,
+   "cost": 38176.11,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 24,
+   "ms": 63,
+   "projected": 1317.18,
+   "cost": 38935.55,
+   "approvals": 0,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 25,
+   "ms": 26,
+   "projected": 557.74,
+   "cost": 39493.29,
+   "approvals": 0,
+   "ot": {},
+   "expedites": []
+  }
+ ],
+ "parsing": {
+  "n": 14,
+  "correct": 13,
+  "hallucinated": 0,
+  "wrong": [
+   {
+    "ok": false,
+    "errs": [
+     "arr_from 11!=9"
+    ],
+    "halluc": false,
+    "kind": "supplier_delay",
+    "text": "KL Trade: our delivery truck broke down, deliveries for Day 9-12 pushed 2 days."
+   }
+  ]
+ },
+ "baseline": null
+}

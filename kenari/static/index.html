@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kenari Planning</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div class="shell">
+  <nav class="side" aria-label="Main">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="7" fill="currentColor"/><path d="M10 22V10m0 6 7-6m-5 4 6 8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><strong>Kenari</strong><span>Planning office</span></div>
+    </div>
+    <a href="#today" data-view="today"><svg viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4v-5h-6v5H5a1 1 0 0 1-1-1z"/></svg><span>Today</span><b class="badge" id="navDecisions" hidden></b></a>
+    <a href="#orders" data-view="orders"><svg viewBox="0 0 24 24"><path d="M5 6h14M5 12h14M5 18h9"/></svg><span>Orders</span><b class="badge risk" id="navRisk" hidden></b></a>
+    <a href="#line" data-view="line"><svg viewBox="0 0 24 24"><path d="M3 20V10l5 3V10l5 3V6l8 4v10z"/></svg><span>Production line</span></a>
+    <a href="#materials" data-view="materials"><svg viewBox="0 0 24 24"><path d="M12 3 4 7v10l8 4 8-4V7zM4 7l8 4 8-4M12 11v10"/></svg><span>Materials</span><b class="badge risk" id="navShort" hidden></b></a>
+    <a href="#messages" data-view="messages"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Messages</span><b class="badge" id="navMsg" hidden></b></a>
+    <a href="#history" data-view="history"><svg viewBox="0 0 24 24"><path d="M12 7v5l3 2M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg><span>Plan history</span></a>
+    <div class="side-foot">
+      <div class="conn"><span id="connDot" class="dot"></span><span id="connText">Connecting…</span></div>
+      <div id="who" class="who"></div>
+      <button id="logout" class="link">Sign out</button>
+    </div>
+  </nav>
+
+  <div class="main">
+    <header class="top">
+      <div class="when">
+        <h1 id="dayTitle">Loading…</h1>
+        <p id="daySub"></p>
+      </div>
+      <div class="top-actions">
+        <label class="plan-pick"><span>Showing</span><select id="snap"></select></label>
+        <button id="replan" class="btn ghost">
+          <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/></svg>Re-plan</button>
+        <button id="submit" class="btn primary">
+          <svg viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></svg><span id="submitText">Submit plan</span></button>
+      </div>
+    </header>
+    <div id="banner" class="banner" hidden></div>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</div>
+
+<aside id="drawer" class="drawer" aria-hidden="true">
+  <div class="drawer-head"><h2 id="drawerTitle"></h2><button id="drawerClose" class="icon" aria-label="Close">✕</button></div>
+  <div id="drawerBody" class="drawer-body"></div>
+</aside>
+<div id="scrim" class="scrim" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

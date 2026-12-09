@@ -1,0 +1,10 @@
+FROM python:3.12-slim
+WORKDIR /srv
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY kenari/ kenari/
+COPY history/ history/
+RUN useradd -m kenari && mkdir -p logs && chown kenari logs
+USER kenari
+EXPOSE 8095
+CMD ["python", "-m", "kenari.web"]

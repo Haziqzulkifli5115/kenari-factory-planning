@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in · Kenari Planning</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body class="login">
+<main class="login-box">
+  <div class="brand">
+    <svg viewBox="0 0 32 32" aria-hidden="true" style="width:32px;height:32px;color:#0F6B6E;stroke:none"><rect x="3" y="3" width="26" height="26" rx="7" fill="currentColor"/><path d="M10 22V10m0 6 7-6m-5 4 6 8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div><strong>Kenari</strong><span>Planning office</span></div>
+  </div>
+  <h1>Welcome back</h1>
+  <p>Sign in with the access token from your administrator.</p>
+  <form id="f">
+    <label for="tok">Access token</label>
+    <input id="tok" type="password" autocomplete="current-password" required autofocus>
+    <button type="submit" class="btn primary">Sign in</button>
+    <p id="err" class="err" role="alert"></p>
+  </form>
+</main>
+<script src="/static/login.js"></script>
+</body>
+</html>

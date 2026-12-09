@@ -1,0 +1,291 @@
+{
+ "report": {
+  "cost": {
+   "expedite": 0.0,
+   "holding": 2975.23,
+   "late_penalty": 18700.0,
+   "obsolete": 0.0,
+   "overtime": 360.0,
+   "waste": 0.0
+  },
+  "day": 26,
+  "kpi": {
+   "idle_minutes_lost": 0,
+   "late_days": 95,
+   "on_time": 44,
+   "on_time_pct": 72.1,
+   "open_orders": 3,
+   "orders_done": 58,
+   "orders_total": 61,
+   "shortage_events": 155,
+   "shortage_units": 47941
+  },
+  "scenario": "gen102",
+  "total_cost": 22035.23
+ },
+ "replan_ms": {
+  "avg": 282,
+  "max": 488
+ },
+ "days": [
+  {
+   "day": 1,
+   "ms": 342,
+   "projected": 8066.3,
+   "cost": 50.22,
+   "approvals": 2,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 2,
+   "ms": 380,
+   "projected": 12642.94,
+   "cost": 95.34,
+   "approvals": 7,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 3,
+   "ms": 433,
+   "projected": 17317.85,
+   "cost": 140.93,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 4,
+   "ms": 365,
+   "projected": 19210.79,
+   "cost": 292.66,
+   "approvals": 2,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 5,
+   "ms": 326,
+   "projected": 19261.8,
+   "cost": 427.83,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 6,
+   "ms": 328,
+   "projected": 21710.28,
+   "cost": 557.45,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 7,
+   "ms": 317,
+   "projected": 21543.85,
+   "cost": 675.11,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 8,
+   "ms": 488,
+   "projected": 22661.21,
+   "cost": 1400.03,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 9,
+   "ms": 325,
+   "projected": 23940.02,
+   "cost": 2127.77,
+   "approvals": 2,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 10,
+   "ms": 302,
+   "projected": 23212.44,
+   "cost": 3061.31,
+   "approvals": 2,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 11,
+   "ms": 291,
+   "projected": 22258.1,
+   "cost": 4297.88,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 12,
+   "ms": 318,
+   "projected": 22705.58,
+   "cost": 5944.18,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 13,
+   "ms": 392,
+   "projected": 21006.67,
+   "cost": 7985.45,
+   "approvals": 2,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 14,
+   "ms": 319,
+   "projected": 18840.67,
+   "cost": 10024.26,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 15,
+   "ms": 311,
+   "projected": 16775.1,
+   "cost": 12417.34,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 16,
+   "ms": 297,
+   "projected": 14998.65,
+   "cost": 14843.9,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 17,
+   "ms": 328,
+   "projected": 6903.37,
+   "cost": 16709.93,
+   "approvals": 1,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 18,
+   "ms": 280,
+   "projected": 5394.8,
+   "cost": 18540.02,
+   "approvals": 0,
+   "ot": {
+    "S5": 60
+   },
+   "expedites": []
+  },
+  {
+   "day": 19,
+   "ms": 238,
+   "projected": 3520.74,
+   "cost": 19904.96,
+   "approvals": 2,
+   "ot": {
+    "S2": 60
+   },
+   "expedites": []
+  },
+  {
+   "day": 20,
+   "ms": 218,
+   "projected": 2134.94,
+   "cost": 20683.65,
+   "approvals": 0,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 21,
+   "ms": 168,
+   "projected": 1346.04,
+   "cost": 21398.87,
+   "approvals": 0,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 22,
+   "ms": 128,
+   "projected": 630.82,
+   "cost": 21800.63,
+   "approvals": 0,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 23,
+   "ms": 91,
+   "projected": 234.61,
+   "cost": 21886.76,
+   "approvals": 0,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 24,
+   "ms": 47,
+   "projected": 148.48,
+   "cost": 21962.59,
+   "approvals": 0,
+   "ot": {},
+   "expedites": []
+  },
+  {
+   "day": 25,
+   "ms": 19,
+   "projected": 72.64,
+   "cost": 22035.23,
+   "approvals": 0,
+   "ot": {},
+   "expedites": []
+  }
+ ],
+ "parsing": {
+  "n": 18,
+  "correct": 18,
+  "hallucinated": 0,
+  "wrong": []
+ },
+ "baseline": {
+  "cost": {
+   "expedite": 0.0,
+   "holding": 1510.45,
+   "late_penalty": 46450.0,
+   "obsolete": 0.0,
+   "overtime": 0.0,
+   "waste": 0.0
+  },
+  "day": 26,
+  "kpi": {
+   "idle_minutes_lost": 0,
+   "late_days": 131,
+   "on_time": 30,
+   "on_time_pct": 49.2,
+   "open_orders": 10,
+   "orders_done": 51,
+   "orders_total": 61,
+   "shortage_events": 0,
+   "shortage_units": 0
+  },
+  "scenario": "gen102",
+  "total_cost": 47960.45
+ }
+}

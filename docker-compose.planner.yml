@@ -1,0 +1,21 @@
+services:
+  factory:
+    build: .
+    ports: ["8090:8090"]
+    environment:
+      SCENARIO: /srv/scenarios/practice1.json
+      ALLOW_RESET: "1"
+      MODE: "manual"
+  planner:
+    build:
+      context: .
+      dockerfile: Dockerfile.planner
+    ports: ["8095:8095"]
+    depends_on: [factory]
+    environment:
+      SIM_URL: http://factory:8090
+      KENARI_HOST: 0.0.0.0
+      KENARI_MODE: supervised
+      KENARI_USERS: ${KENARI_USERS:-}
+      KENARI_SECRET: ${KENARI_SECRET:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
